@@ -1,7 +1,7 @@
 # **ANDROID ARCHITECTURE**
 Android Architecture in layman terms means the components associated to run an Android device. It is divided into five sections and four layers. The below diagram will give you a clear demonstration of different android architecture stages:
 
-![](https://drive.google.com/open?id=1WOWwW_fUvSFcp0KHjSHoTAegaotl6m0S)
+
 
 ## The Kernel layer:
 This layer is responsible for storing all the drivers like camera driver, Display driver, Bluetooth driver, Flash memory drivers driver etc.
