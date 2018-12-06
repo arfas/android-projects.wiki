@@ -20,6 +20,6 @@ It is the third layer in the architecture. It is responsible for higher level se
  * Notification Manager: Allows the developers to display notifications to the users
  * Content Providers: Allows applications to share data without external apps
  * View System: Set of Views  to create application UI
-
+## Application Layer:
 This is the final layer in the architecture. Every application which you see in your android phone is located in his layer. From clock to games and from contacts to social networking apps all are included in this layer.
 
