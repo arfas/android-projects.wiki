@@ -1,4 +1,4 @@
-### # **ANDROID ARCHITECTURE**
+### **ANDROID ARCHITECTURE**
 Android Architecture in layman terms means the components associated to run an Android device. It is divided into five sections and four layers. The below diagram will give you a clear demonstration of different android architecture stages:
 
 
